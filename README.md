@@ -1,9 +1,3 @@
-## 📌 Featured Projects
-- Automated Deployment Platform
-- GenAI LMS content creation with Documents
-- Swarm Algorithm solutions
-
-## 📊 GitHub Stats
 
 # Hi, I'm Mayank Shrivastav 👋
 
